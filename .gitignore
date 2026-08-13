@@ -1,0 +1,10 @@
+target/
+**/target/
+.env
+**/.env
+*.env
+startup-error.txt
+**/startup-error.txt
+.idea/
+.vscode/
+*.log
